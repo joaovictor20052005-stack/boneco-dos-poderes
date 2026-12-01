@@ -1,0 +1,6 @@
+opencv-python
+numpy
+mediapipe
+vosk
+sounddevice
+pyfirmata2
