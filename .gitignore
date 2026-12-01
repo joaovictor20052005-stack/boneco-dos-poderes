@@ -1,0 +1,14 @@
+# Modelos baixados automaticamente pelo programa (sao grandes)
+*.task
+vosk-model-*/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Sistema
+.vscode/
+Thumbs.db
